@@ -813,6 +813,7 @@ export function Landing({ onStart }: LandingProps) {
           </div>
           <p className="mb-1.5">© {new Date().getFullYear()} Smiley Rhuan. Todos os direitos reservados.</p>
           <p className="text-[10px] sm:text-xs text-slate-400">Edifício Willtay - R. Moritz Germano Hoffmann, 66 - Sala 204 - Centro 1, Brusque - SC, 88350-180</p>
+          <p className="text-[10px] sm:text-xs text-slate-400 mt-1">CNPJ 51.831.073/0001-66 · <a href="/privacidade/" className="underline hover:text-slate-600">Política de Privacidade</a> · <a href="/termos/" className="underline hover:text-slate-600">Termos de Uso</a></p>
         </div>
         
         <div className="flex flex-col sm:flex-row gap-3 sm:gap-8 items-center text-xs sm:text-sm font-semibold">
